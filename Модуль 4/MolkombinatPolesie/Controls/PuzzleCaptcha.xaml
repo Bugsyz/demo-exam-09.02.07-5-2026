@@ -1,0 +1,11 @@
+<UserControl x:Class="MolkombinatPolesie.Controls.PuzzleCaptcha"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel>
+        <TextBlock Text="Соберите картинку: нажмите на два фрагмента, чтобы поменять их местами"
+                   TextWrapping="Wrap" Margin="0,0,0,6" />
+        <UniformGrid x:Name="PiecesGrid" Rows="2" Columns="2" Width="240" Height="240" />
+        <Button x:Name="ShuffleButton" Content="Перемешать" Margin="0,8,0,0" Padding="10,4"
+                HorizontalAlignment="Center" Click="ShuffleButton_Click" />
+    </StackPanel>
+</UserControl>

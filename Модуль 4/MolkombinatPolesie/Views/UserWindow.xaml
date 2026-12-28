@@ -1,0 +1,12 @@
+<Window x:Class="MolkombinatPolesie.Views.UserWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Style="{StaticResource AppWindow}" WindowStartupLocation="CenterScreen"
+        Title="Молочный комбинат Полесье - Рабочий стол пользователя"
+        Width="560" Height="300" MinWidth="440" MinHeight="240">
+    <StackPanel VerticalAlignment="Center" Margin="20">
+        <TextBlock x:Name="WelcomeText" Style="{StaticResource HeaderText}" HorizontalAlignment="Center" />
+        <Button Content="Выйти" Style="{StaticResource MainButton}" HorizontalAlignment="Center"
+                Click="LogoutButton_Click" />
+    </StackPanel>
+</Window>

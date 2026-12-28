@@ -1,0 +1,26 @@
+<Window x:Class="MolkombinatPolesie.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:MolkombinatPolesie.Controls"
+        Style="{StaticResource AppWindow}" WindowStartupLocation="CenterScreen"
+        Title="Молочный комбинат Полесье - Авторизация"
+        Width="460" Height="690" MinWidth="400" MinHeight="620">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="30,20" MaxWidth="420">
+            <TextBlock Text="Вход в систему" Style="{StaticResource HeaderText}" />
+
+            <Label Content="Логин *" Target="{Binding ElementName=LoginTextBox}" Padding="0" />
+            <TextBox x:Name="LoginTextBox" MaxLength="50" />
+
+            <Label Content="Пароль *" Target="{Binding ElementName=UserPasswordBox}" Padding="0" />
+            <PasswordBox x:Name="UserPasswordBox" MaxLength="50" />
+
+            <GroupBox Header="Проверка" Padding="10" Margin="0,0,0,14">
+                <controls:PuzzleCaptcha x:Name="Captcha" />
+            </GroupBox>
+
+            <Button x:Name="LoginButton" Content="Войти" Style="{StaticResource MainButton}"
+                    Margin="0" IsDefault="True" Click="LoginButton_Click" />
+        </StackPanel>
+    </ScrollViewer>
+</Window>

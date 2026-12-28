@@ -1,0 +1,35 @@
+<Application x:Class="MolkombinatPolesie.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="Views/LoginWindow.xaml"
+             DispatcherUnhandledException="App_DispatcherUnhandledException">
+    <Application.Resources>
+        <!-- общий вид всех окон -->
+        <Style x:Key="AppWindow" TargetType="Window">
+            <Setter Property="FontFamily" Value="Segoe UI" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Background" Value="#F4F8FB" />
+        </Style>
+        <Style x:Key="HeaderText" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="20" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Foreground" Value="#1F6FA8" />
+            <Setter Property="Margin" Value="0,0,0,12" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style x:Key="MainButton" TargetType="Button">
+            <Setter Property="Background" Value="#1F6FA8" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Padding" Value="14,7" />
+            <Setter Property="Margin" Value="0,0,8,0" />
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="5" />
+            <Setter Property="Margin" Value="0,3,0,10" />
+        </Style>
+        <Style TargetType="PasswordBox">
+            <Setter Property="Padding" Value="5" />
+            <Setter Property="Margin" Value="0,3,0,10" />
+        </Style>
+    </Application.Resources>
+</Application>
